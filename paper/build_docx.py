@@ -338,6 +338,12 @@ def main():
     with open(PATH, encoding="utf-8") as f:
         lines = f.read().splitlines()
 
+    # 封面已含题目与副标题；正文从摘要开始，避免第二页重复标题
+    for idx, line in enumerate(lines):
+        if line.strip().startswith("## 摘要"):
+            lines = lines[idx:]
+            break
+
     doc = Document()
     sec = doc.sections[0]
     sec.page_width = Cm(21)
