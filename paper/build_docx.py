@@ -459,7 +459,7 @@ def main():
     for lab, name, fn in APPX:
         figure_slot(doc, 0, name, img=fn, label=lab)
 
-    heading(doc, "附录 H 代码与数据", 2)
+    heading(doc, "附录 B 代码与数据", 2)
     p = doc.add_paragraph()
     pf = p.paragraph_format
     pf.line_spacing = 1.5
