@@ -311,12 +311,6 @@ def main():
     sec.top_margin = sec.bottom_margin = Cm(2.5)
     add_page_number(sec)
 
-    p = doc.add_paragraph()
-    p.alignment = WD_ALIGN_PARAGRAPH.CENTER
-    p.paragraph_format.space_before = Pt(0)
-    p.paragraph_format.space_after = Pt(8)
-    add_runs(p, f"学号：{STUDENT_ID}    姓名：{STUDENT_NAME}", size=12)
-
     style = doc.styles["Normal"]
     style.font.name = TIMES
     style.font.size = Pt(12)
@@ -353,6 +347,12 @@ def main():
                 p.paragraph_format.space_after = Pt(10)
                 p.paragraph_format.line_spacing = 1.5
                 add_runs(p, text, east=SONG, size=15)
+                p = doc.add_paragraph()
+                p.alignment = WD_ALIGN_PARAGRAPH.CENTER
+                p.paragraph_format.space_before = Pt(4)
+                p.paragraph_format.space_after = Pt(6)
+                p.paragraph_format.line_spacing = 1.5
+                add_runs(p, f"{STUDENT_NAME}　　{STUDENT_ID}", size=12)
                 continue
             if text.startswith("参考文献"):
                 in_bib = True
