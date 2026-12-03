@@ -9,7 +9,6 @@ venv/
 
 # Node
 node_modules/
-web/dist/
 .pnpm-store/
 
 # 编辑器与系统

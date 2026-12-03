@@ -1,0 +1,51 @@
+[
+ {
+  "source": "mta",
+  "calls": 164,
+  "status": "ok",
+  "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+  "license": "NY Open Data / NYC MTA（公开数据）"
+ },
+ {
+  "source": "meteo_year",
+  "calls": 1,
+  "status": "ok",
+  "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.7831&longitude=-73.9712&start_date=2024-01-01&end_date=2024-12-31&hourly=temperature_2m%2Cprecipitation%2Csnowfall%2Crelative_humidity_2m%2Cwind_speed_10m&timezone=America%2FNew_York&wind_speed_unit=ms&precipitation_unit=mm",
+  "license": "CC BY 4.0 / Open-Meteo.com (ERA5)"
+ },
+ {
+  "source": "citibike_202404",
+  "calls": 1,
+  "status": "ok",
+  "url": "https://tripdata.s3.amazonaws.com/202404-citibike-tripdata.zip",
+  "license": "Citi Bike / Lyft 公开行程数据（NYC Bike Share）"
+ },
+ {
+  "source": "citibike_202410",
+  "calls": 1,
+  "status": "ok",
+  "url": "https://tripdata.s3.amazonaws.com/202410-citibike-tripdata.zip",
+  "license": "Citi Bike / Lyft 公开行程数据（NYC Bike Share）"
+ },
+ {
+  "source": "diag_lm",
+  "calls": 1,
+  "status": "ok",
+  "url": "https://overpass.private.coffee/api/interpreter",
+  "license": "ODbL 1.0 (OpenStreetMap contributors)"
+ },
+ {
+  "source": "osm_landmarks",
+  "calls": 1,
+  "status": "ok",
+  "url": "https://overpass-api.de/api/interpreter",
+  "license": "ODbL 1.0 (OpenStreetMap contributors)"
+ },
+ {
+  "source": "gtfs_subway",
+  "calls": 1,
+  "status": "ok",
+  "url": "http://web.mta.info/developers/data/nyct/subway/google_transit.zip",
+  "license": "MTA Open Data（GTFS 公开时刻表）"
+ }
+]

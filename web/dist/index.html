@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>纽约地铁通勤压力可视分析</title>
+    <meta name="description" content="基于真实闸机客流、GTFS 时刻表与气象数据的通勤时空可视分析与智能体辅助系统" />
+    <link rel="stylesheet" href="./assets/app.css" />
+    <!-- esbuild 静态包：给 React 一个最小 process 壳，避免 dev/prod 分支报错 -->
+    <script>window.process = window.process || { env: { NODE_ENV: 'production' } };</script>
+    <script>
+      // 盲调辅助：任何脚本错误都直接显示在页面上，便于把问题贴回来
+      (function () {
+        function show(kind, text) {
+          var box = document.getElementById('errbox');
+          if (!box) {
+            box = document.createElement('pre');
+            box.id = 'errbox';
+            box.style.cssText =
+              'position:fixed;left:0;right:0;bottom:0;max-height:45%;overflow:auto;' +
+              'background:#2a0f12;color:#ffb4b4;font:12px/1.5 ui-monospace,monospace;' +
+              'padding:12px;z-index:99999;white-space:pre-wrap;border-top:1px solid #ff5f5f';
+            document.body.appendChild(box);
+          }
+          box.textContent = '[' + kind + '] ' + text;
+        }
+        window.addEventListener('error', function (e) {
+          show('脚本错误', (e.message || '') + '\n' + (e.filename || '') + ':' + (e.lineno || '') +
+            ((e.error && e.error.stack) ? '\n' + e.error.stack : ''));
+        });
+        window.addEventListener('unhandledrejection', function (e) {
+          var r = e.reason;
+          show('未处理的 Promise', (r && (r.stack || r.message)) || String(r));
+        });
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="./assets/app.js"></script>
+  </body>
+</html>
