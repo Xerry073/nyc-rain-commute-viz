@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 密钥
+.env
+
+# Node
+node_modules/
+web/dist/
+.pnpm-store/
+
+# 编辑器与系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# 论文中间稿（终稿请放 paper/final/）
+paper/final/*.aux
+paper/final/*.log
+paper/final/*.out
+
+# 大体积原始数据（Citi Bike zip 约 1.56 GB；下载方式见 data/README.md）
+data/raw/
+
+# 本地临时文件与原始截图
+.tmp/
+_tmp/
+新建文件夹/
+
+# 论文中间版本（保留 paper/*.pdf 与 figures）
+paper/.bak_*/
+paper/*.docx
+
+# 内部过程文档（公开仓库不建议提交）
+HANDOVER.md
+评审意见.md
+《数据可视化与智能交互》期末论文.pdf
+
+# 便携版 Node（体积大，不入库；用 scripts/install_node.py 重建）
+.tools/

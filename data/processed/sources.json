@@ -1,0 +1,1532 @@
+[
+  {
+    "fetched_at": "20261109T111832Z",
+    "name": "mta__stations",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 stations；424 行",
+    "raw_file": "mta__stations.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T112031Z",
+    "name": "mta__station_daily_202403",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_202403；13128 行",
+    "raw_file": "mta__station_daily_202403.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T113035Z",
+    "name": "meteo_year",
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.7831&longitude=-73.9712&start_date=2024-01-01&end_date=2024-12-31&hourly=temperature_2m%2Cprecipitation%2Csnowfall%2Crelative_humidity_2m%2Cwind_speed_10m&timezone=America%2FNew_York&wind_speed_unit=ms&precipitation_unit=mm",
+    "license": "CC BY 4.0 / Open-Meteo.com (ERA5)",
+    "note": "逐小时气温、降水、降雪、湿度、风速；用于降雨弹性回归与异常天气判定",
+    "raw_file": "meteo_year.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T113503Z",
+    "name": "citibike_202404",
+    "url": "https://tripdata.s3.amazonaws.com/202404-citibike-tripdata.zip",
+    "license": "Citi Bike / Lyft 公开行程数据（NYC Bike Share）",
+    "note": "月度行程明细 600 MB",
+    "raw_file": "citibike_202404.zip",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T114522Z",
+    "name": "citibike_202410",
+    "url": "https://tripdata.s3.amazonaws.com/202410-citibike-tripdata.zip",
+    "license": "Citi Bike / Lyft 公开行程数据（NYC Bike Share）",
+    "note": "月度行程明细 960 MB",
+    "raw_file": "citibike_202410.zip",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T115421Z",
+    "name": "mta__station_daily_20240101",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20240101；1272 行",
+    "raw_file": "mta__station_daily_20240101.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T115425Z",
+    "name": "mta__station_daily_20240104",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20240104；1272 行",
+    "raw_file": "mta__station_daily_20240104.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T115429Z",
+    "name": "mta__station_daily_20240107",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20240107；1271 行",
+    "raw_file": "mta__station_daily_20240107.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T115432Z",
+    "name": "mta__station_daily_20240110",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20240110；1272 行",
+    "raw_file": "mta__station_daily_20240110.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T115437Z",
+    "name": "mta__station_daily_20240113",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20240113；1270 行",
+    "raw_file": "mta__station_daily_20240113.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T115441Z",
+    "name": "mta__station_daily_20240116",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20240116；1272 行",
+    "raw_file": "mta__station_daily_20240116.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T115445Z",
+    "name": "mta__station_daily_20240119",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20240119；1267 行",
+    "raw_file": "mta__station_daily_20240119.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T115449Z",
+    "name": "mta__station_daily_20240122",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20240122；1272 行",
+    "raw_file": "mta__station_daily_20240122.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T115453Z",
+    "name": "mta__station_daily_20240125",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20240125；1272 行",
+    "raw_file": "mta__station_daily_20240125.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T115456Z",
+    "name": "mta__station_daily_20240128",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20240128；1271 行",
+    "raw_file": "mta__station_daily_20240128.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T115500Z",
+    "name": "mta__station_daily_20240131",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20240131；1272 行",
+    "raw_file": "mta__station_daily_20240131.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T115503Z",
+    "name": "mta__station_daily_20240203",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20240203；1265 行",
+    "raw_file": "mta__station_daily_20240203.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T115507Z",
+    "name": "mta__station_daily_20240206",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20240206；1272 行",
+    "raw_file": "mta__station_daily_20240206.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T115511Z",
+    "name": "mta__station_daily_20240209",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20240209；1272 行",
+    "raw_file": "mta__station_daily_20240209.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T115515Z",
+    "name": "mta__station_daily_20240212",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20240212；1272 行",
+    "raw_file": "mta__station_daily_20240212.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T115518Z",
+    "name": "mta__station_daily_20240215",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20240215；1269 行",
+    "raw_file": "mta__station_daily_20240215.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T115522Z",
+    "name": "mta__station_daily_20240218",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20240218；1268 行",
+    "raw_file": "mta__station_daily_20240218.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T115526Z",
+    "name": "mta__station_daily_20240221",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20240221；1271 行",
+    "raw_file": "mta__station_daily_20240221.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T115530Z",
+    "name": "mta__station_daily_20240224",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20240224；1270 行",
+    "raw_file": "mta__station_daily_20240224.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T115534Z",
+    "name": "mta__station_daily_20240227",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20240227；1272 行",
+    "raw_file": "mta__station_daily_20240227.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T115538Z",
+    "name": "mta__station_daily_20240301",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20240301；1270 行",
+    "raw_file": "mta__station_daily_20240301.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T115541Z",
+    "name": "mta__station_daily_20240304",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20240304；1272 行",
+    "raw_file": "mta__station_daily_20240304.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T115545Z",
+    "name": "mta__station_daily_20240307",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20240307；1271 行",
+    "raw_file": "mta__station_daily_20240307.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T115549Z",
+    "name": "mta__station_daily_20240310",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20240310；1271 行",
+    "raw_file": "mta__station_daily_20240310.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T115552Z",
+    "name": "mta__station_daily_20240313",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20240313；1272 行",
+    "raw_file": "mta__station_daily_20240313.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T115556Z",
+    "name": "mta__station_daily_20240316",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20240316；1269 行",
+    "raw_file": "mta__station_daily_20240316.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T115600Z",
+    "name": "mta__station_daily_20240319",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20240319；1272 行",
+    "raw_file": "mta__station_daily_20240319.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T115603Z",
+    "name": "mta__station_daily_20240322",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20240322；1267 行",
+    "raw_file": "mta__station_daily_20240322.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T115607Z",
+    "name": "mta__station_daily_20240325",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20240325；1272 行",
+    "raw_file": "mta__station_daily_20240325.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T115610Z",
+    "name": "mta__station_daily_20240328",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20240328；1270 行",
+    "raw_file": "mta__station_daily_20240328.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T115614Z",
+    "name": "mta__station_daily_20240331",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20240331；1270 行",
+    "raw_file": "mta__station_daily_20240331.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T115619Z",
+    "name": "mta__station_daily_20240403",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20240403；1272 行",
+    "raw_file": "mta__station_daily_20240403.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T115622Z",
+    "name": "mta__station_daily_20240406",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20240406；1271 行",
+    "raw_file": "mta__station_daily_20240406.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T115626Z",
+    "name": "mta__station_daily_20240409",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20240409；1272 行",
+    "raw_file": "mta__station_daily_20240409.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T115629Z",
+    "name": "mta__station_daily_20240412",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20240412；1272 行",
+    "raw_file": "mta__station_daily_20240412.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T115633Z",
+    "name": "mta__station_daily_20240415",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20240415；1272 行",
+    "raw_file": "mta__station_daily_20240415.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T115636Z",
+    "name": "mta__station_daily_20240418",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20240418；1272 行",
+    "raw_file": "mta__station_daily_20240418.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T115640Z",
+    "name": "mta__station_daily_20240421",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20240421；1269 行",
+    "raw_file": "mta__station_daily_20240421.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T115643Z",
+    "name": "mta__station_daily_20240424",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20240424；1268 行",
+    "raw_file": "mta__station_daily_20240424.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T115647Z",
+    "name": "mta__station_daily_20240427",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20240427；1269 行",
+    "raw_file": "mta__station_daily_20240427.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T115650Z",
+    "name": "mta__station_daily_20240430",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20240430；1272 行",
+    "raw_file": "mta__station_daily_20240430.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T115654Z",
+    "name": "mta__station_daily_20240503",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20240503；1265 行",
+    "raw_file": "mta__station_daily_20240503.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T115658Z",
+    "name": "mta__station_daily_20240506",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20240506；1272 行",
+    "raw_file": "mta__station_daily_20240506.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T115701Z",
+    "name": "mta__station_daily_20240509",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20240509；1272 行",
+    "raw_file": "mta__station_daily_20240509.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T115705Z",
+    "name": "mta__station_daily_20240512",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20240512；1272 行",
+    "raw_file": "mta__station_daily_20240512.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T115710Z",
+    "name": "mta__station_daily_20240515",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20240515；1272 行",
+    "raw_file": "mta__station_daily_20240515.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T115714Z",
+    "name": "mta__station_daily_20240518",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20240518；1271 行",
+    "raw_file": "mta__station_daily_20240518.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T115718Z",
+    "name": "mta__station_daily_20240521",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20240521；1272 行",
+    "raw_file": "mta__station_daily_20240521.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T115721Z",
+    "name": "mta__station_daily_20240524",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20240524；1264 行",
+    "raw_file": "mta__station_daily_20240524.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T115724Z",
+    "name": "mta__station_daily_20240527",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20240527；1270 行",
+    "raw_file": "mta__station_daily_20240527.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T115728Z",
+    "name": "mta__station_daily_20240530",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20240530；1268 行",
+    "raw_file": "mta__station_daily_20240530.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T115732Z",
+    "name": "mta__station_daily_20240602",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20240602；1268 行",
+    "raw_file": "mta__station_daily_20240602.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T115736Z",
+    "name": "mta__station_daily_20240605",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20240605；1272 行",
+    "raw_file": "mta__station_daily_20240605.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T115739Z",
+    "name": "mta__station_daily_20240608",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20240608；1270 行",
+    "raw_file": "mta__station_daily_20240608.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T115743Z",
+    "name": "mta__station_daily_20240611",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20240611；1272 行",
+    "raw_file": "mta__station_daily_20240611.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T115747Z",
+    "name": "mta__station_daily_20240614",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20240614；1269 行",
+    "raw_file": "mta__station_daily_20240614.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T115751Z",
+    "name": "mta__station_daily_20240617",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20240617；1272 行",
+    "raw_file": "mta__station_daily_20240617.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T115754Z",
+    "name": "mta__station_daily_20240620",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20240620；1272 行",
+    "raw_file": "mta__station_daily_20240620.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T115758Z",
+    "name": "mta__station_daily_20240623",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20240623；1272 行",
+    "raw_file": "mta__station_daily_20240623.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T115801Z",
+    "name": "mta__station_daily_20240626",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20240626；1272 行",
+    "raw_file": "mta__station_daily_20240626.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T115805Z",
+    "name": "mta__station_daily_20240629",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20240629；1269 行",
+    "raw_file": "mta__station_daily_20240629.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T115809Z",
+    "name": "mta__station_daily_20240702",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20240702；1271 行",
+    "raw_file": "mta__station_daily_20240702.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T115812Z",
+    "name": "mta__station_daily_20240705",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20240705；1263 行",
+    "raw_file": "mta__station_daily_20240705.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T115816Z",
+    "name": "mta__station_daily_20240708",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20240708；1263 行",
+    "raw_file": "mta__station_daily_20240708.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T115819Z",
+    "name": "mta__station_daily_20240711",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20240711；1263 行",
+    "raw_file": "mta__station_daily_20240711.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T115823Z",
+    "name": "mta__station_daily_20240714",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20240714；1259 行",
+    "raw_file": "mta__station_daily_20240714.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T115827Z",
+    "name": "mta__station_daily_20240717",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20240717；1264 行",
+    "raw_file": "mta__station_daily_20240717.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T115830Z",
+    "name": "mta__station_daily_20240720",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20240720；1262 行",
+    "raw_file": "mta__station_daily_20240720.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T115834Z",
+    "name": "mta__station_daily_20240723",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20240723；1266 行",
+    "raw_file": "mta__station_daily_20240723.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T115837Z",
+    "name": "mta__station_daily_20240726",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20240726；1261 行",
+    "raw_file": "mta__station_daily_20240726.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T115841Z",
+    "name": "mta__station_daily_20240729",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20240729；1266 行",
+    "raw_file": "mta__station_daily_20240729.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T115845Z",
+    "name": "mta__station_daily_20240801",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20240801；1266 行",
+    "raw_file": "mta__station_daily_20240801.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T115848Z",
+    "name": "mta__station_daily_20240804",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20240804；1264 行",
+    "raw_file": "mta__station_daily_20240804.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T115851Z",
+    "name": "mta__station_daily_20240807",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20240807；1268 行",
+    "raw_file": "mta__station_daily_20240807.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T115855Z",
+    "name": "mta__station_daily_20240810",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20240810；1264 行",
+    "raw_file": "mta__station_daily_20240810.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T115900Z",
+    "name": "mta__station_daily_20240813",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20240813；1272 行",
+    "raw_file": "mta__station_daily_20240813.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T115904Z",
+    "name": "mta__station_daily_20240816",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20240816；1265 行",
+    "raw_file": "mta__station_daily_20240816.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T115907Z",
+    "name": "mta__station_daily_20240819",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20240819；1270 行",
+    "raw_file": "mta__station_daily_20240819.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T115911Z",
+    "name": "mta__station_daily_20240822",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20240822；1270 行",
+    "raw_file": "mta__station_daily_20240822.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T115914Z",
+    "name": "mta__station_daily_20240825",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20240825；1266 行",
+    "raw_file": "mta__station_daily_20240825.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T115918Z",
+    "name": "mta__station_daily_20240828",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20240828；1272 行",
+    "raw_file": "mta__station_daily_20240828.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T115921Z",
+    "name": "mta__station_daily_20240831",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20240831；1264 行",
+    "raw_file": "mta__station_daily_20240831.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T115925Z",
+    "name": "mta__station_daily_20240903",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20240903；1272 行",
+    "raw_file": "mta__station_daily_20240903.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T115928Z",
+    "name": "mta__station_daily_20240906",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20240906；1268 行",
+    "raw_file": "mta__station_daily_20240906.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T115932Z",
+    "name": "mta__station_daily_20240909",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20240909；1272 行",
+    "raw_file": "mta__station_daily_20240909.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T115936Z",
+    "name": "mta__station_daily_20240912",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20240912；1270 行",
+    "raw_file": "mta__station_daily_20240912.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T115940Z",
+    "name": "mta__station_daily_20240915",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20240915；1270 行",
+    "raw_file": "mta__station_daily_20240915.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T115943Z",
+    "name": "mta__station_daily_20240918",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20240918；1272 行",
+    "raw_file": "mta__station_daily_20240918.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T115947Z",
+    "name": "mta__station_daily_20240921",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20240921；1270 行",
+    "raw_file": "mta__station_daily_20240921.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T115950Z",
+    "name": "mta__station_daily_20240924",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20240924；1272 行",
+    "raw_file": "mta__station_daily_20240924.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T115955Z",
+    "name": "mta__station_daily_20240927",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20240927；1272 行",
+    "raw_file": "mta__station_daily_20240927.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T115959Z",
+    "name": "mta__station_daily_20240930",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20240930；1272 行",
+    "raw_file": "mta__station_daily_20240930.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T120002Z",
+    "name": "mta__station_daily_20241003",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20241003；1269 行",
+    "raw_file": "mta__station_daily_20241003.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T120007Z",
+    "name": "mta__station_daily_20241006",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20241006；1272 行",
+    "raw_file": "mta__station_daily_20241006.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T120014Z",
+    "name": "mta__station_daily_20241009",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20241009；1272 行",
+    "raw_file": "mta__station_daily_20241009.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T120019Z",
+    "name": "mta__station_daily_20241012",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20241012；1266 行",
+    "raw_file": "mta__station_daily_20241012.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T120024Z",
+    "name": "mta__station_daily_20241015",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20241015；1272 行",
+    "raw_file": "mta__station_daily_20241015.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T120031Z",
+    "name": "mta__station_daily_20241018",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20241018；1270 行",
+    "raw_file": "mta__station_daily_20241018.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T120036Z",
+    "name": "mta__station_daily_20241021",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20241021；1272 行",
+    "raw_file": "mta__station_daily_20241021.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T120045Z",
+    "name": "mta__station_daily_20241024",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20241024；1271 行",
+    "raw_file": "mta__station_daily_20241024.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T120051Z",
+    "name": "mta__station_daily_20241027",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20241027；1270 行",
+    "raw_file": "mta__station_daily_20241027.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T120058Z",
+    "name": "mta__station_daily_20241030",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20241030；1272 行",
+    "raw_file": "mta__station_daily_20241030.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T120102Z",
+    "name": "mta__station_daily_20241102",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20241102；1266 行",
+    "raw_file": "mta__station_daily_20241102.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T120111Z",
+    "name": "mta__station_daily_20241105",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20241105；1272 行",
+    "raw_file": "mta__station_daily_20241105.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T120121Z",
+    "name": "mta__station_daily_20241108",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20241108；1265 行",
+    "raw_file": "mta__station_daily_20241108.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T120124Z",
+    "name": "mta__station_daily_20241111",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20241111；1272 行",
+    "raw_file": "mta__station_daily_20241111.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T120129Z",
+    "name": "mta__station_daily_20241114",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20241114；1267 行",
+    "raw_file": "mta__station_daily_20241114.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T120134Z",
+    "name": "mta__station_daily_20241117",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20241117；1270 行",
+    "raw_file": "mta__station_daily_20241117.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T120137Z",
+    "name": "mta__station_daily_20241120",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20241120；1272 行",
+    "raw_file": "mta__station_daily_20241120.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T120142Z",
+    "name": "mta__station_daily_20241123",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20241123；1260 行",
+    "raw_file": "mta__station_daily_20241123.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T120146Z",
+    "name": "mta__station_daily_20241126",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20241126；1270 行",
+    "raw_file": "mta__station_daily_20241126.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T120152Z",
+    "name": "mta__station_daily_20241129",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20241129；1272 行",
+    "raw_file": "mta__station_daily_20241129.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T120156Z",
+    "name": "mta__station_daily_20241202",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20241202；1272 行",
+    "raw_file": "mta__station_daily_20241202.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T120201Z",
+    "name": "mta__station_daily_20241205",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20241205；1271 行",
+    "raw_file": "mta__station_daily_20241205.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T120205Z",
+    "name": "mta__station_daily_20241208",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20241208；1272 行",
+    "raw_file": "mta__station_daily_20241208.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T120208Z",
+    "name": "mta__station_daily_20241211",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20241211；1272 行",
+    "raw_file": "mta__station_daily_20241211.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T120212Z",
+    "name": "mta__station_daily_20241214",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20241214；1272 行",
+    "raw_file": "mta__station_daily_20241214.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T120216Z",
+    "name": "mta__station_daily_20241217",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20241217；1272 行",
+    "raw_file": "mta__station_daily_20241217.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T120220Z",
+    "name": "mta__station_daily_20241220",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20241220；1269 行",
+    "raw_file": "mta__station_daily_20241220.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T120225Z",
+    "name": "mta__station_daily_20241223",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20241223；1272 行",
+    "raw_file": "mta__station_daily_20241223.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T120230Z",
+    "name": "mta__station_daily_20241226",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20241226；1272 行",
+    "raw_file": "mta__station_daily_20241226.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T120233Z",
+    "name": "mta__station_daily_20241229",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_daily_20241229；1272 行",
+    "raw_file": "mta__station_daily_20241229.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T120245Z",
+    "name": "mta__network_hourly_202401",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 network_hourly_202401；744 行",
+    "raw_file": "mta__network_hourly_202401.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T120256Z",
+    "name": "mta__network_hourly_202402",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 network_hourly_202402；696 行",
+    "raw_file": "mta__network_hourly_202402.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T120308Z",
+    "name": "mta__network_hourly_202403",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 network_hourly_202403；743 行",
+    "raw_file": "mta__network_hourly_202403.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T120330Z",
+    "name": "mta__network_hourly_202404",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 network_hourly_202404；720 行",
+    "raw_file": "mta__network_hourly_202404.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T120340Z",
+    "name": "mta__network_hourly_202405",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 network_hourly_202405；744 行",
+    "raw_file": "mta__network_hourly_202405.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T120353Z",
+    "name": "mta__network_hourly_202406",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 network_hourly_202406；720 行",
+    "raw_file": "mta__network_hourly_202406.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T120405Z",
+    "name": "mta__network_hourly_202407",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 network_hourly_202407；744 行",
+    "raw_file": "mta__network_hourly_202407.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T120420Z",
+    "name": "mta__network_hourly_202408",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 network_hourly_202408；744 行",
+    "raw_file": "mta__network_hourly_202408.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T120429Z",
+    "name": "mta__network_hourly_202409",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 network_hourly_202409；720 行",
+    "raw_file": "mta__network_hourly_202409.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T120441Z",
+    "name": "mta__network_hourly_202410",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 network_hourly_202410；744 行",
+    "raw_file": "mta__network_hourly_202410.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T120448Z",
+    "name": "mta__network_hourly_202411",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 network_hourly_202411；720 行",
+    "raw_file": "mta__network_hourly_202411.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T120500Z",
+    "name": "mta__network_hourly_202412",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 network_hourly_202412；744 行",
+    "raw_file": "mta__network_hourly_202412.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T120503Z",
+    "name": "mta__station_hour_20240304",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_hour_20240304；10074 行",
+    "raw_file": "mta__station_hour_20240304.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T120507Z",
+    "name": "mta__station_hour_20240305",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_hour_20240305；10108 行",
+    "raw_file": "mta__station_hour_20240305.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T120511Z",
+    "name": "mta__station_hour_20240306",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_hour_20240306；10106 行",
+    "raw_file": "mta__station_hour_20240306.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T120517Z",
+    "name": "mta__station_hour_20240307",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_hour_20240307；10102 行",
+    "raw_file": "mta__station_hour_20240307.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T120523Z",
+    "name": "mta__station_hour_20240308",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_hour_20240308；10112 行",
+    "raw_file": "mta__station_hour_20240308.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T120526Z",
+    "name": "mta__station_hour_20240309",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_hour_20240309；9791 行",
+    "raw_file": "mta__station_hour_20240309.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T120530Z",
+    "name": "mta__station_hour_20240310",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_hour_20240310；9363 行",
+    "raw_file": "mta__station_hour_20240310.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T120533Z",
+    "name": "mta__station_hour_20240603",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_hour_20240603；10005 行",
+    "raw_file": "mta__station_hour_20240603.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T120537Z",
+    "name": "mta__station_hour_20240604",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_hour_20240604；10099 行",
+    "raw_file": "mta__station_hour_20240604.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T120540Z",
+    "name": "mta__station_hour_20240605",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_hour_20240605；10117 行",
+    "raw_file": "mta__station_hour_20240605.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T120544Z",
+    "name": "mta__station_hour_20240606",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_hour_20240606；10090 行",
+    "raw_file": "mta__station_hour_20240606.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T120549Z",
+    "name": "mta__station_hour_20240607",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_hour_20240607；10115 行",
+    "raw_file": "mta__station_hour_20240607.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T120553Z",
+    "name": "mta__station_hour_20240608",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_hour_20240608；9814 行",
+    "raw_file": "mta__station_hour_20240608.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T120607Z",
+    "name": "mta__station_hour_20240609",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_hour_20240609；9753 行",
+    "raw_file": "mta__station_hour_20240609.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T120611Z",
+    "name": "mta__station_hour_20240902",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_hour_20240902；9832 行",
+    "raw_file": "mta__station_hour_20240902.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T120616Z",
+    "name": "mta__station_hour_20240903",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_hour_20240903；10079 行",
+    "raw_file": "mta__station_hour_20240903.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T120619Z",
+    "name": "mta__station_hour_20240904",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_hour_20240904；10093 行",
+    "raw_file": "mta__station_hour_20240904.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T120623Z",
+    "name": "mta__station_hour_20240905",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_hour_20240905；10073 行",
+    "raw_file": "mta__station_hour_20240905.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T120628Z",
+    "name": "mta__station_hour_20240906",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_hour_20240906；10105 行",
+    "raw_file": "mta__station_hour_20240906.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T120631Z",
+    "name": "mta__station_hour_20240907",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_hour_20240907；9676 行",
+    "raw_file": "mta__station_hour_20240907.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T120635Z",
+    "name": "mta__station_hour_20240908",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_hour_20240908；9630 行",
+    "raw_file": "mta__station_hour_20240908.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T120638Z",
+    "name": "mta__station_hour_20241202",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_hour_20241202；10100 行",
+    "raw_file": "mta__station_hour_20241202.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T120642Z",
+    "name": "mta__station_hour_20241203",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_hour_20241203；10127 行",
+    "raw_file": "mta__station_hour_20241203.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T120647Z",
+    "name": "mta__station_hour_20241204",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_hour_20241204；10124 行",
+    "raw_file": "mta__station_hour_20241204.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T120650Z",
+    "name": "mta__station_hour_20241205",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_hour_20241205；10137 行",
+    "raw_file": "mta__station_hour_20241205.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T120702Z",
+    "name": "mta__station_hour_20241206",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_hour_20241206；10140 行",
+    "raw_file": "mta__station_hour_20241206.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T120705Z",
+    "name": "mta__station_hour_20241207",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_hour_20241207；9679 行",
+    "raw_file": "mta__station_hour_20241207.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T120709Z",
+    "name": "mta__station_hour_20241208",
+    "url": "https://data.ny.gov/resource/wujg-7c2s.json",
+    "license": "NY Open Data / NYC MTA（公开数据）",
+    "note": "聚合层 station_hour_20241208；9622 行",
+    "raw_file": "mta__station_hour_20241208.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T133131Z",
+    "name": "diag_lm",
+    "url": "https://overpass.private.coffee/api/interpreter",
+    "license": "ODbL 1.0 (OpenStreetMap contributors)",
+    "note": "",
+    "raw_file": "diag_lm.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T133204Z",
+    "name": "osm_landmarks",
+    "url": "https://overpass-api.de/api/interpreter",
+    "license": "ODbL 1.0 (OpenStreetMap contributors)",
+    "note": "著名地标与交通枢纽 27 处（按名称精确匹配）",
+    "raw_file": "osm_landmarks.json",
+    "status": "ok"
+  },
+  {
+    "fetched_at": "20261109T134353Z",
+    "name": "gtfs_subway",
+    "url": "http://web.mta.info/developers/data/nyct/subway/google_transit.zip",
+    "license": "MTA Open Data（GTFS 公开时刻表）",
+    "note": "地铁时刻表静态包 5.35 MB（缓存）",
+    "raw_file": "gtfs_subway.zip",
+    "status": "ok"
+  }
+]

@@ -1,0 +1,2 @@
+# 数据管道仅依赖标准库 + numpy；不需要 pandas
+numpy>=1.24
