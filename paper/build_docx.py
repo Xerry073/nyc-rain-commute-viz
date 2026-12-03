@@ -156,7 +156,7 @@ def heading(doc, text, level):
         pf.space_before = Pt(12)
         pf.space_after = Pt(6)
         pf.keep_with_next = True
-        if re.match(r"^第\s*\d+\s*章", text) or text.startswith("附录"):
+        if re.match(r"^第\s*\d+\s*章", text) or (text.startswith("附录") and not text.startswith("附录 B")):
             pf.page_break_before = True
         size = 14
     else:
