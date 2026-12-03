@@ -298,6 +298,41 @@ def add_page_number(section):
     set_run_font(run, size=9)
 
 
+def cover_page(doc):
+    for _ in range(3):
+        p = doc.add_paragraph()
+        p.paragraph_format.space_after = Pt(0)
+        p.paragraph_format.line_spacing = 1.5
+
+    p = doc.add_paragraph()
+    p.alignment = WD_ALIGN_PARAGRAPH.CENTER
+    p.paragraph_format.space_before = Pt(24)
+    p.paragraph_format.space_after = Pt(10)
+    p.paragraph_format.line_spacing = 1.3
+    add_runs(p, "降雨如何重塑城市通勤的时间格局？", east=HEI, size=22, bold=True)
+
+    p = doc.add_paragraph()
+    p.alignment = WD_ALIGN_PARAGRAPH.CENTER
+    p.paragraph_format.space_after = Pt(72)
+    p.paragraph_format.line_spacing = 1.5
+    add_runs(p, "——纽约地铁的多源时空可视化与智能体辅助", east=SONG, size=14)
+
+    p = doc.add_paragraph()
+    p.alignment = WD_ALIGN_PARAGRAPH.CENTER
+    p.paragraph_format.space_after = Pt(6)
+    p.paragraph_format.line_spacing = 1.5
+    add_runs(p, STUDENT_NAME, east=SONG, size=14)
+
+    for text in (f"学号：{STUDENT_ID}", "课程：数据可视化与智能交互", "2026 年 12 月 3 日"):
+        p = doc.add_paragraph()
+        p.alignment = WD_ALIGN_PARAGRAPH.CENTER
+        p.paragraph_format.space_after = Pt(4)
+        p.paragraph_format.line_spacing = 1.5
+        add_runs(p, text, east=SONG, size=12)
+
+    doc.add_page_break()
+
+
 def main():
     out = sys.argv[1] if len(sys.argv) > 1 else os.path.join(os.path.dirname(PATH), "论文.docx")
     with open(PATH, encoding="utf-8") as f:
@@ -315,6 +350,8 @@ def main():
     style.font.name = TIMES
     style.font.size = Pt(12)
     style.element.rPr.rFonts.set(qn("w:eastAsia"), SONG)
+
+    cover_page(doc)
 
     i = 0
     skip_section = False
@@ -347,12 +384,6 @@ def main():
                 p.paragraph_format.space_after = Pt(10)
                 p.paragraph_format.line_spacing = 1.5
                 add_runs(p, text, east=SONG, size=15)
-                p = doc.add_paragraph()
-                p.alignment = WD_ALIGN_PARAGRAPH.CENTER
-                p.paragraph_format.space_before = Pt(4)
-                p.paragraph_format.space_after = Pt(6)
-                p.paragraph_format.line_spacing = 1.5
-                add_runs(p, f"{STUDENT_NAME}　　{STUDENT_ID}", size=12)
                 continue
             if text.startswith("参考文献"):
                 in_bib = True
