@@ -14,9 +14,13 @@ from docx.enum.table import WD_TABLE_ALIGNMENT
 from docx.enum.text import WD_ALIGN_PARAGRAPH, WD_LINE_SPACING
 from docx.oxml import OxmlElement
 from docx.oxml.ns import qn
+from docx.opc.constants import RELATIONSHIP_TYPE as RT
 from docx.shared import Cm, Pt, RGBColor
 
 PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "paper.md")
+REPO_URL = "https://github.com/Xerry073/nyc-rain-commute-viz"
+STUDENT_ID = "24300240172"
+STUDENT_NAME = "陈熙睿"
 
 FIG_AFTER = {
     "3.2": [(1, "数据处理流程")],
@@ -81,6 +85,35 @@ def add_runs(par, text, east=SONG, latin=TIMES, size=12, bold=False, color=None)
             b = True
         run = par.add_run(t)
         set_run_font(run, east=east, latin=latin, size=size, bold=b, color=color)
+
+
+def add_link(par, url, text=None, size=12):
+    part = par.part
+    r_id = part.relate_to(url, RT.HYPERLINK, is_external=True)
+    h = OxmlElement("w:hyperlink")
+    h.set(qn("r:id"), r_id)
+    r = OxmlElement("w:r")
+    rPr = OxmlElement("w:rPr")
+    rFonts = OxmlElement("w:rFonts")
+    rFonts.set(qn("w:ascii"), TIMES)
+    rFonts.set(qn("w:hAnsi"), TIMES)
+    rFonts.set(qn("w:eastAsia"), SONG)
+    rPr.append(rFonts)
+    sz = OxmlElement("w:sz")
+    sz.set(qn("w:val"), str(int(size * 2)))
+    rPr.append(sz)
+    color = OxmlElement("w:color")
+    color.set(qn("w:val"), "0563C1")
+    rPr.append(color)
+    u = OxmlElement("w:u")
+    u.set(qn("w:val"), "single")
+    rPr.append(u)
+    r.append(rPr)
+    t = OxmlElement("w:t")
+    t.text = text or url
+    r.append(t)
+    h.append(r)
+    par._p.append(h)
 
 
 def clean(text):
@@ -278,6 +311,12 @@ def main():
     sec.top_margin = sec.bottom_margin = Cm(2.5)
     add_page_number(sec)
 
+    p = doc.add_paragraph()
+    p.alignment = WD_ALIGN_PARAGRAPH.CENTER
+    p.paragraph_format.space_before = Pt(0)
+    p.paragraph_format.space_after = Pt(8)
+    add_runs(p, f"学号：{STUDENT_ID}    姓名：{STUDENT_NAME}", size=12)
+
     style = doc.styles["Normal"]
     style.font.name = TIMES
     style.font.size = Pt(12)
@@ -382,6 +421,19 @@ def main():
 
     for lab, name, fn in APPX:
         figure_slot(doc, 0, name, img=fn, label=lab)
+
+    heading(doc, "附录 H 代码与数据", 2)
+    p = doc.add_paragraph()
+    pf = p.paragraph_format
+    pf.line_spacing = 1.5
+    pf.space_after = Pt(2)
+    add_runs(p, "代码、处理后的数据与网页：", size=12)
+    add_link(p, REPO_URL, REPO_URL, size=12)
+    body_par(
+        doc,
+        "仓库包含 agent/、pipeline/、web/、data/processed/ 与论文图表。原始 Citi Bike 压缩包共 1.56 GB，不进入仓库；下载与重建命令见仓库 README。",
+        indent=True,
+    )
 
     doc.save(out)
     print("saved", out)

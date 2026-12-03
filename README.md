@@ -3,7 +3,7 @@
 《数据可视化与智能交互》期末论文工程，包含代码、处理后的数据、论文与图表。
 
 - 仓库：https://github.com/Xerry073/nyc-rain-commute-viz
-- 论文 PDF：[paper/期末论文初稿.pdf](paper/期末论文初稿.pdf)
+- 论文 PDF：[paper/24300240172_陈熙睿_期末论文终版.pdf](paper/24300240172_陈熙睿_期末论文终版.pdf)
 - 数据来源：[data/DATA_SOURCES.md](data/DATA_SOURCES.md)
 
 课程要求论文分六章：题目与摘要、引言与背景、数据预处理与特征工程、可视化设计与系统实现、案例分析与结果讨论、结论与展望。摘要与第 1–5 节按这六章的顺序写，第 6–8 节是运行、目录和链接。
@@ -235,7 +235,7 @@ paper/figures/            论文图表
 
 ## 8 论文与数据
 
-- 论文 PDF：[paper/期末论文初稿.pdf](paper/期末论文初稿.pdf)
+- 论文 PDF：[paper/24300240172_陈熙睿_期末论文终版.pdf](paper/24300240172_陈熙睿_期末论文终版.pdf)
 - 论文正文：[paper/paper.md](paper/paper.md)
 - 数据来源与下载：[data/DATA_SOURCES.md](data/DATA_SOURCES.md)
 - 清洗规则：[data/CLEANING_RULES.md](data/CLEANING_RULES.md)
